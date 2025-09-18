@@ -1,0 +1,8 @@
+table th {background-color: black; color : white;}
+/*manda a cor do th que esta dentro do table ficar preto e o texto branco*/
+td:hover, th:hover{background-color: yellow; transition: 0.1ms;}
+/* td:Hover manda que quando passar o mouse por cima do td (e do th) vai acontecer algo*/
+tr:nth-child(even) {background-color: gray;}
+/*nth-child seleciona elementos com base em suas posições em um grupo de elementos irmãos,
+independentemente do tipo de elemento.*/
+

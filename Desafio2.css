@@ -1,0 +1,13 @@
+h2::before{content: "⭐" ;}
+/* A::before {content : X;} adiciona um X antes do A*/
+a::after{content: "⬅";}
+/* A::after {content : X;} adiciona um X Depois do A*/
+/*professor, muidei o estilo da seta só pra ficar na mesma direção*/
+p::selection {background-color: yellow; color: black;}
+/* A::selection diz que quando selecionar a tal coisa, algo vai acontecer, no caso
+ficou amarelo e o texto ficou preto*/ 
+p::first-letter {font-size: 2em; color: red;}
+/* A::first-letter Muda a primeira letra de uma certa coisa
+
+/*ESSES QUE SEGUEM DOIS PONTOS, O OBJETO SELECIONADO DEVE ESTAR COLADO AO PSEUDO ELEMENTO
+se for:  a ::after{content: "➡️";} NÃO VAI FUNCIONAR, PQ ELES NÃO ESTÃO CONECTADOS

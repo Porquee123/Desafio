@@ -1,0 +1,8 @@
+section > p {color: blue;}
+/* A > B seleciona todos os elementos B que estão dentro de um A*/
+h2 + p {font-style: italic;}
+/*seleciona o p depois de um h2 */
+li+li+li {color: green}
+/* provavelmente deve ter um jeito mais facil, mas seleciona */
+div span {font-weight: bold;}
+/*todo span dentro do div fica em negrito*/

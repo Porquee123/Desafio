@@ -1,0 +1,6 @@
+a[href*="https"] {color: green;}
+a[href*=".org"] {color : red;}
+a[href*="fifa"] {background-color: yellow;}
+input[type="password"] 
+{
+border-color: blue;}
